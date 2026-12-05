@@ -1,0 +1,20 @@
+{
+  "name": "ds_store",
+  "package": "ds_store",
+  "version": "1.0.0",
+  "title": "مكتبة ds_store — مكتبة ds_store للغة APL للغة APL",
+  "description": "مكتبة ds_store للغة APL. كلمات عربية للغة APL تلف حزمة ds_store.",
+  "entry": "ds_store_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ds_store"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ds_store"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ds_store"
+}
